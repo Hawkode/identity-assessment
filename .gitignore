@@ -1,0 +1,23 @@
+# Local config and secrets
+config.local.*
+*.local.*
+.env
+
+# Raw tool output (sanitise before committing anything from here)
+reports/raw/
+exports/
+output/
+
+# Tool output that lands next to the tool by default
+ad_hc_*.html
+ad_hc_*.xml
+*_BloodHound.zip
+*BloodHound*.zip
+test-results/
+M365BaselineConformance*
+ScubaResults*
+
+# Editor and OS
+.vscode/
+Thumbs.db
+.DS_Store
