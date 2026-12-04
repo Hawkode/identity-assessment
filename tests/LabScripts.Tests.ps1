@@ -160,7 +160,7 @@ Describe 'Remove-AdLabMisconfig.ps1' {
             }
         }
         Mock Get-ADOrganizationalUnit { [pscustomobject]@{ Name = 'LabSeed' } }
-        Mock Get-ADObject { @() }
+        Mock Get-ADObject { [pscustomobject]@{ Name = 'svc-sql'; ObjectClass = 'user'; DistinguishedName = 'CN=svc-sql,OU=LabSeed,DC=contoso,DC=com' } }
         Mock Get-ADGroupMember { [pscustomobject]@{ SamAccountName = 'IT-Ops-Admins' } }
         Mock Remove-ADGroupMember {}
         Mock Remove-ADOrganizationalUnit {}
