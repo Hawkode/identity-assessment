@@ -15,3 +15,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `tests/LabScripts.Tests.ps1`: Pester tests for both lab scripts with AD mocked
 - CI: PSScriptAnalyzer and Pester on every push and pull request
 - MIT licence
+- Dependabot: monthly version updates for the GitHub Actions used in CI
