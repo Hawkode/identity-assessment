@@ -36,7 +36,8 @@ Method: Build > Attack > Detect > Investigate > Harden.
 | 1 | Seed DC01 | Done | Lab |
 | 1 | PingCastle scan of the seeded domain | Done | Lab |
 | 1 | PingCastle findings write-up | Done | Lab |
-| 2 | BloodHound CE: collect, attack paths | Planned | Lab |
+| 2 | BloodHound CE: collect, attack paths | Done | Lab |
+| 2 | BloodHound findings write-up | Done | Lab |
 | 3 | Maester against the lab tenant | Planned | Lab |
 | 4 | ScubaGear against the lab tenant (Entra only) | Planned | Lab |
 | 5 | Detect: Kerberoasting and AS-REP roasting | Planned | Lab |
@@ -56,10 +57,12 @@ Method: Build > Attack > Detect > Investigate > Harden.
 ## Runbooks
 
 1. [PingCastle: AD health check](runbook/01-pingcastle.md)
+2. [BloodHound CE: AD attack paths](runbook/02-bloodhound.md)
 
 ## Findings
 
 1. [PingCastle: baseline vs seeded](docs/findings/01-pingcastle.md)
+2. [BloodHound: attack paths](docs/findings/02-bloodhound.md)
 
 ## Running the tests
 
