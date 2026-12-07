@@ -12,6 +12,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - CI also runs the Pester tests in Windows PowerShell 5.1, the version the lab scripts run in on a DC
 
 ### Added
+- `runbook/02-bloodhound.md`: SharpHound collection (incl. the Defender AMSI runtime block and the lab workaround), BloodHound CE install and ingest on Kali, the four attack-path queries with Cypher
+- `docs/findings/02-bloodhound.md`: four attack-path findings with screenshots (svc-sql to Domain Admins, Kerberoastable, AS-REP roastable, unconstrained delegation), PingCastle vs BloodHound, lessons
 - `docs/findings/01-pingcastle.md`: PingCastle baseline vs seeded scores, which seeded misconfigurations were caught and how, baseline findings with lab decisions, lessons
 - README with scope, repo layout, phase status, lab layout and lab vs production notes
 - `lab/New-AdLabMisconfig.ps1`: seeds a nested admin chain into Domain Admins, a Kerberoastable privileged service account, an AS-REP roastable user and a computer with unconstrained delegation. Idempotent, `-WhatIf`, transcript.
