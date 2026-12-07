@@ -16,7 +16,7 @@
     Runs on : DC01 or an admin workstation with RSAT, Windows PowerShell 5.1 or 7
     Requires: ActiveDirectory module, Domain Admin rights
     Author  : Alex
-    Version : 1.0 - 04/12/2026
+    Version : 1.1 - 07/12/2026
 #>
 [CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'High')]
 param(
@@ -70,5 +70,7 @@ catch {
     throw
 }
 finally {
-    Stop-Transcript -ErrorAction SilentlyContinue -WhatIf:$false | Out-Null
+    # Windows PowerShell 5.1's Stop-Transcript has no -WhatIf, so clear the preference instead
+    $WhatIfPreference = $false
+    Stop-Transcript -ErrorAction SilentlyContinue | Out-Null
 }
