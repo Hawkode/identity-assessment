@@ -73,6 +73,7 @@ Describe 'New-AdLabMisconfig.ps1' {
             Should -Invoke Add-ADGroupMember -Times 0 -Exactly
             Should -Invoke Set-ADAccountControl -Times 0 -Exactly
             Should -Invoke Read-Host -Times 0 -Exactly
+            Should -Invoke Stop-Transcript -Times 1 -Exactly
         }
 
         It 'creates the OU, two groups, two users and one computer' {
@@ -173,6 +174,7 @@ Describe 'Remove-AdLabMisconfig.ps1' {
             Should -Invoke Remove-ADGroupMember -Times 0 -Exactly
             Should -Invoke Remove-ADOrganizationalUnit -Times 0 -Exactly
             Should -Invoke Export-Csv -Times 0 -Exactly
+            Should -Invoke Stop-Transcript -Times 1 -Exactly
         }
 
         It 'takes IT-Ops-Admins out of Domain Admins and deletes the OU' {

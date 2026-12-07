@@ -21,7 +21,7 @@
     Requires: ActiveDirectory module, Domain Admin rights
     Undo    : .\Remove-AdLabMisconfig.ps1, or restore the DC01 checkpoint
     Author  : Alex
-    Version : 1.0 - 04/12/2026
+    Version : 1.1 - 07/12/2026
 #>
 [CmdletBinding(SupportsShouldProcess)]
 param(
@@ -122,5 +122,7 @@ catch {
     throw
 }
 finally {
-    Stop-Transcript -ErrorAction SilentlyContinue -WhatIf:$false | Out-Null
+    # Windows PowerShell 5.1's Stop-Transcript has no -WhatIf, so clear the preference instead
+    $WhatIfPreference = $false
+    Stop-Transcript -ErrorAction SilentlyContinue | Out-Null
 }

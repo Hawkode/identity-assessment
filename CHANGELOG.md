@@ -5,6 +5,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+- Lab scripts failed in Windows PowerShell 5.1: `Stop-Transcript` there has no `-WhatIf`, so a `-WhatIf` run errored and left the transcript open, which then blocked the next run. The transcript now closes in both 5.1 and 7.
+
+### Changed
+- CI also runs the Pester tests in Windows PowerShell 5.1, the version the lab scripts run in on a DC
+
 ### Added
 - README with scope, repo layout, phase status, lab layout and lab vs production notes
 - `lab/New-AdLabMisconfig.ps1`: seeds a nested admin chain into Domain Admins, a Kerberoastable privileged service account, an AS-REP roastable user and a computer with unconstrained delegation. Idempotent, `-WhatIf`, transcript.
