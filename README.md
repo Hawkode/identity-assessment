@@ -28,13 +28,14 @@ Method: Build > Attack > Detect > Investigate > Harden.
 
 | Phase | Work | Status | Tested in |
 |---|---|---|---|
-| 1 | Seed script (`New-AdLabMisconfig.ps1`) | Done | Offline (lint, stubbed dry run) |
+| 1 | Seed script (`New-AdLabMisconfig.ps1`) | Done | Lab |
 | 1 | Remove script (`Remove-AdLabMisconfig.ps1`) | Done | Offline (lint, stubbed dry run) |
-| 1 | Pester tests and CI | Written | CI (first run on push) |
+| 1 | Pester tests and CI (Windows PowerShell 5.1 and 7) | Done | CI |
 | 1 | PingCastle runbook | Done | - |
-| 1 | PingCastle baseline scan (DC01 before seeding) | Planned | Lab |
-| 1 | Seed DC01 | Planned | Lab |
-| 1 | PingCastle scan of the seeded domain | Planned | Lab |
+| 1 | PingCastle baseline scan (DC01 before seeding) | Done | Lab |
+| 1 | Seed DC01 | Done | Lab |
+| 1 | PingCastle scan of the seeded domain | Done | Lab |
+| 1 | PingCastle findings write-up | Done | Lab |
 | 2 | BloodHound CE: collect, attack paths | Planned | Lab |
 | 3 | Maester against the lab tenant | Planned | Lab |
 | 4 | ScubaGear against the lab tenant (Entra only) | Planned | Lab |
@@ -55,6 +56,10 @@ Method: Build > Attack > Detect > Investigate > Harden.
 ## Runbooks
 
 1. [PingCastle: AD health check](runbook/01-pingcastle.md)
+
+## Findings
+
+1. [PingCastle: baseline vs seeded](docs/findings/01-pingcastle.md)
 
 ## Running the tests
 

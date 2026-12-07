@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - CI also runs the Pester tests in Windows PowerShell 5.1, the version the lab scripts run in on a DC
 
 ### Added
+- `docs/findings/01-pingcastle.md`: PingCastle baseline vs seeded scores, which seeded misconfigurations were caught and how, baseline findings with lab decisions, lessons
 - README with scope, repo layout, phase status, lab layout and lab vs production notes
 - `lab/New-AdLabMisconfig.ps1`: seeds a nested admin chain into Domain Admins, a Kerberoastable privileged service account, an AS-REP roastable user and a computer with unconstrained delegation. Idempotent, `-WhatIf`, transcript.
 - `lab/Remove-AdLabMisconfig.ps1`: exports the seeded objects to CSV, removes the chain from Domain Admins, deletes the seed OU
