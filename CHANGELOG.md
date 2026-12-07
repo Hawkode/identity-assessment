@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+- `docs/findings/01-pingcastle.md`: PingCastle baseline vs seeded scores, which seeded misconfigurations were caught and how, baseline findings with lab decisions, lessons
+
 ### Fixed
 - Lab scripts failed in Windows PowerShell 5.1: `Stop-Transcript` there has no `-WhatIf`, so a `-WhatIf` run errored and left the transcript open, which then blocked the next run. The transcript now closes in both 5.1 and 7.
 
